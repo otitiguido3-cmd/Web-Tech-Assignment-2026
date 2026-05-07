@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register </title>
+    <link rel="stylesheet" href="form.css">
+</head>
+<body class="wrapper">
+    <section class="header-section">
+        
+        <header>
+            <div class="dynamic-greetings"></div>
+            
+            <div class="header-content">
+                <div class="header-content">
+                <img class="school-logo" src="images/badge.gif" alt="School Badge">
+                <div id="day"><h1></h1></div>
+                <div id="m-d-y"><h1></h1></div>
+                
+                <div class="nav-button">
+                    <nav>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="school-profile.html">School Profile</a></li>
+                        <li><a href="applicationForm.html"><img class="apply_now" src="images/applyNow_edited.png" alt="Apply Now"></a></li>
+                        <li><a href="login-register.html">Login or Register</a></li>
+                    </ul>
+                </nav>
+                </div>
+            </div>
+            </div>
+            
+            
+        </header>
+    </section>
+
+
+
+
+    <main>
+        <div class="login-items">
+            <div class="create-account">
+                <h2>Create an Account</h2>
+                <form action="registration-details.php" method="post">
+                    <label for="RegName">Full Name</label>
+                    <input type="text" name="RegName" placeholder="Enter full name" required><br>
+                    <label for="RegEmail">Email</label>
+                    <input type="text" name="RegEmail" placeholder="Email." required><br>
+                    <label for="RegPassword">Password</label>
+                    <input type="password" name="RegPassword" ><br>
+                    <label for="confirmRegPassword">Confirm Password</label>
+                    <input type="password" name="RegPassword" ><br>
+                    <button class="bt" type="submit">Submit</button>
+                    <button class="bt1" type="reset">Clear</button>
+                </form>
+                <label for="sign-in">Have any account? <a href="login.html">Sign in</a></label>
+                <label for="sign-in">Do not have an account? <a href="login-register.html">Register</a></label>
+            </div>
+            <div class="login-banner">
+                <h2 class="assistance">Contact Us for Technical Assistance!</h2>
+            </div>
+            
+        </div>
+        
+    </main>
+
+
+
+
+    
+    <section>
+        <footer>
+            <div class="footer">
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="school-profile.html">School Profile</a></li>
+                        <li><a href="applicationForm.html">Application an Admission </a></li>
+                        <li><a href="login-register.html">Login or Register</a></li>
+                    </ul>
+                </nav>
+                <div class="social-media">
+                    <div class="social-media-login">
+                    <a href="https://chat.whatsapp.com/DrOpmYXk35TB2sf2kF8siT"><div class="facebook"><img src="images/whatsaap.jpeg" alt="Whatsapp"></div></a>
+                    <a href="#"><div class="youtube"><img src="images/youtube.png" alt="YouTube"></div></a>
+                    <a href="#"></a><div class="twitter"><img src="images/twitter.png" alt="Twitter"></div></a>
+                </div>
+                </div>
+                
+            </div>
+        </section>
+    </footer>
+    <script src="main.js"></script>
+    
+</body>
+</html>

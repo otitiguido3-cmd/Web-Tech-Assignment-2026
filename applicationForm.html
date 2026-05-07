@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application Form</title>
+    <link rel="stylesheet" href="form.css">
+    
+</head>
+<body class="wrapper">
+    <section class="header-section">
+        
+        <header>
+            <div class="dynamic-greetings"></div>
+            
+            <div class="header-content">
+                <div class="header-content">
+                <img class="school-logo" src="images/badge.gif" alt="School Badge">
+                <div id="day"><h1></h1></div>
+                <div id="m-d-y"><h1></h1></div>
+                
+                <div class="nav-button">
+                    <nav>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="school-profile.html">School Profile</a></li>
+                        <li><a href="applicationForm.html"><img class="apply_now" src="images/applyNow_edited.png" alt="Apply Now"></a></li>
+                        <li><a href="login-register.html">Login or Register</a></li>
+                    </ul>
+                </nav>
+                </div>
+            </div>
+            </div>
+            
+            
+        </header>
+    </section>
+
+    <div class="welcome">
+        <h1>ST.IGNATIUS GIRLS' BOARDING SECONDARY SCHOOL</h1>
+        <h2 class="application-f">APPLICATION FORM</h2>
+    </div>
+    <form action="formSubmission.php" method="post" enctype="multipart/form-data" name="application-form" > 
+        <fieldset>
+            <h2>Names</h2>
+            <label >First Name</label>
+            <input type="text" placeholder="Enter first name" name="FirstName" required ><br><br>
+            <label>Last Name </label>
+            <input type="text" placeholder="Enter last name" name="Lastname" required><br><br>
+            <label>Other Name </label>
+            <input type="text" placeholder="optional" name="Othername"><br><br>
+        </fieldset>
+       
+        <fieldset>
+            <h2>Contacts</h2>
+            <label>Tel</label>
+            <input type="number" placeholder="Enter Phone number" name="Telephone" required><br><br>
+            <label>Email</label><input type="email" placeholder="Enter email here"  name="email"><br><br>
+        </fieldset>
+        <fieldset>
+            <h2>Gender</h2>
+            <input type="radio" name="gender" value="Male" class="gender" required><label for="gender">Male</label>
+            <input type="radio" name="gender" value="Female"><label for="gender" class="gender">Female</label>
+        </fieldset>
+         
+        <fieldset>
+            
+            <h2>Nationality</h2>
+            <label>Nationality</label>
+            <select name="nationality" value="nationalaity" size="1">
+                <option>Ugandan</option>
+                <option>Kenyan</option>
+                <option>Tanzanian</option>
+                <option>Rwandese</option>
+            </select>
+        </fieldset>
+        
+        <fieldset>
+            <h2>Subject Combination</h2>
+            <select name="subject-combination" value="subject-combination" size="1">
+                <option>Phy/Econ/Math</option>
+                <option>Phy/Chem/Math</option>
+                <option>Phy/Art/Math</option>
+                <option>Phy/Chem/Bio</option>
+                <option>Math/Econ/Geo</option>
+                <option>Math/Econ/Art</option>
+                <option>Bio/Agric/Chem</option>
+                <option>History/Econ/Geo</option>
+                <option>Divinity/Econ/Lit</option>
+            </select>
+            
+        </fieldset>
+        <fieldset>
+            <label class="file-attachment"> Please Attach the suporting academic documents.</label><br><br><input type="file" name="files"> 
+            <input type="submit" value="Submit" value="upload" class="submitButton">
+        </fieldset>
+
+    </form>
+
+    <footer>
+        <div class="footer">
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="school-profile.html">School Profile</a></li>
+                    <li><a href="applicationForm.html">Application an Admission </a></li>
+                    <li><a href="login-register.html">Login or Register</a></li>
+                </ul>
+            </nav>
+            <div class="social-media" >
+                <a href="https://chat.whatsapp.com/DrOpmYXk35TB2sf2kF8siT"><div class="facebook"><img src="images/whatsaap.jpeg" alt="Whatsapp"></div></a>
+                <a href="#"><div class="youtube"><img src="images/youtube.png" alt="YouTube"></div></a>
+                <a href="#"><div class="twitter"><img src="images/twitter.png" alt="Twitter"></div></a>
+            </div>
+            
+        </div>
+        <script src="main.js"></script>
+    </footer>
+</body>
+
+</html>
